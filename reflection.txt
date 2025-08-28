@@ -1,0 +1,1 @@
+Branches allow safe collaboration by isolating changes. They prevent accidental overwrites and make merging structured, so teams can add features independently without breaking main code.
